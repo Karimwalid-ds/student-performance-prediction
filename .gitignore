@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files (the notebook and the app re-create them)
+*.pkl
+catboost_info/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Raw Kaggle file (data.csv is already included)
+student_habits_performance.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
