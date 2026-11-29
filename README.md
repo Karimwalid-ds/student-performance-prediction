@@ -3,7 +3,7 @@
 Predicting a student's exam score from 7 daily habits, then converting it to a grade (A / B / C / D).
 Includes a custom **censored (Tobit) regression** for scores capped at 100, a comparison of 7 algorithms, K-Means student segments, and a **Streamlit app**.
 
-![Streamlit app – prediction page](images/app_predict.png)
+![Streamlit app – prediction page](app_predict.png)
 
 ## Results at a glance
 
@@ -43,7 +43,7 @@ The model predicts the **score** rather than the grade, because the score carrie
 | Naive Bayes (predicts grade directly) | – | – | 67.5% | 0.566 |
 | Decision Tree | 0.753 | 6.85 | 67.0% | 0.605 |
 
-![Confusion matrices for all models](images/confusion_matrices_all_models.png)
+![Confusion matrices for all models](confusion_matrices_all_models.png)
 
 **Why the linear model wins:** the habits relate to the score in straight lines, so trees only add steps and noise, and the network can't beat a line. The one real problem in the data was the cap at 100, and the Tobit model handles exactly that.
 
@@ -56,7 +56,7 @@ The model predicts the **score** rather than the grade, because the score carrie
 
 | Actual vs predicted | Effect of each habit |
 |---|---|
-| ![Actual vs predicted](images/actual_vs_predicted.png) | ![Feature effects](images/feature_effects.png) |
+| ![Actual vs predicted](actual_vs_predicted.png) | ![Feature effects](feature_effects.png) |
 
 ## K-Means segments
 
@@ -73,7 +73,7 @@ Study hours are about the same in every group, so the groups differ in lifestyle
 
 Four pages: predict a student (with how each habit moves the prediction), compare algorithms, K-Means groups, and the data.
 
-![Algorithm comparison page](images/app_compare.png)
+![Algorithm comparison page](app_compare.png)
 
 ## Run it
 
@@ -97,7 +97,7 @@ The notebook's charts are interactive Plotly charts. GitHub doesn't display them
 ├── app.py                                 # Streamlit interface
 ├── data.csv                               # prepared dataset (Kaggle + Grade column)
 ├── prepare_data.py                        # how data.csv was built
-├── images/                                # charts and app screenshots used in this README
+├── *.png                                  # charts and app screenshots used in this README
 └── requirements.txt
 ```
 
